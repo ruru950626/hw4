@@ -12,20 +12,18 @@
   <script type="text/javascript" src="js/jquery.min.js"></script>
   <script type="text/javascript" src="js/image_slide.js"></script>
   <script>
-    function show() 
-    {
-     a1=n1.value
-     a2=n2.value
-    if(a1>a2){
-      document.getElementById("p1").innerHTML = a1 + "大於" + a2
+    function show() {
+       a1 = parseInt(document.getElementById("n1").value);
+       a2 = parseInt(document.getElementById("n2").value);
+
+      if (a1 > a2) {
+        document.getElementById("p1").innerHTML = a1 + "大於" + a2;
+      } else if (a1 < a2) {
+        document.getElementById("p1").innerHTML = a1 + "小於" + a2;
+      } else if (a1 == a2) {
+        document.getElementById("p1").innerHTML = a1 + "等於" + a2;
+      }
     }
-    else if(a1<a2){
-      document.getElementById("p1").innerHTML = a1 + "小於" + a2
-    }
-    else{
-      document.getElementById("p1").innerHTML = a1 + "等於" + a2
-    }
-  }
   </script>
 
 </head>
